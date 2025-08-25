@@ -1,3 +1,3 @@
 # calculadora1
 
-# coloquei a clculadora
+# so abrir ela no google colap e pronto 
